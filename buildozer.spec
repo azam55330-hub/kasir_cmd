@@ -1,6 +1,6 @@
 [app]
-title = Analisis Matriks azam
-package.name = analisismatriksazam
+title = Kasir Terminalazam
+package.name = kasirterminalazazm
 package.domain = org.kampusazam
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
